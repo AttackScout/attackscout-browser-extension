@@ -1,0 +1,273 @@
+{
+  "extName": {
+    "message": "AttackScout: security grade of this site"
+  },
+  "extShortName": {
+    "message": "AttackScout"
+  },
+  "extDescription": {
+    "message": "See the public security grade (A to F) of the site you are on, in one click. Only the domain name is sent, only when you click."
+  },
+  "actionTitle": {
+    "message": "AttackScout: grade this site"
+  },
+  "popupNoDomain": {
+    "message": "This page has no public domain name to audit."
+  },
+  "popupDomainLabel": {
+    "message": "Site:"
+  },
+  "popupPrivacyNote": {
+    "message": "Only this domain name is sent to AttackScout, when you click. The audit only reads what is public on the Internet."
+  },
+  "popupRun": {
+    "message": "Run the public audit"
+  },
+  "popupRunning": {
+    "message": "Audit in progress… This can take up to a minute."
+  },
+  "popupNeedKey": {
+    "message": "Add your AttackScout API key in the settings to run audits."
+  },
+  "popupOpenOptions": {
+    "message": "Open settings"
+  },
+  "popupCreateKey": {
+    "message": "Create a free key"
+  },
+  "popupGradeAria": {
+    "message": "Grade $GRADE$",
+    "placeholders": {
+      "grade": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupPartial": {
+    "message": "Partial grade: fewer than 70% of the checks could be verified."
+  },
+  "popupCached": {
+    "message": "Result from the last 24 hours."
+  },
+  "popupFailedCount": {
+    "message": "Points to fix: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupNoFailure": {
+    "message": "No point to fix in the public audit."
+  },
+  "popupMainPoints": {
+    "message": "Main points"
+  },
+  "popupFamilyCount": {
+    "message": "$FAMILY$: $COUNT$",
+    "placeholders": {
+      "family": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      }
+    }
+  },
+  "popupDeadlines": {
+    "message": "Upcoming deadlines"
+  },
+  "popupFullResult": {
+    "message": "See the full result"
+  },
+  "popupRetry": {
+    "message": "Try again"
+  },
+  "severity_blocking": {
+    "message": "Blocking"
+  },
+  "severity_critical": {
+    "message": "Critical"
+  },
+  "severity_high": {
+    "message": "High"
+  },
+  "severity_medium": {
+    "message": "Medium"
+  },
+  "severity_low": {
+    "message": "Low"
+  },
+  "severity_info": {
+    "message": "Info"
+  },
+  "family_email": {
+    "message": "Email"
+  },
+  "family_web": {
+    "message": "Website"
+  },
+  "family_domain": {
+    "message": "Domain name"
+  },
+  "family_dns": {
+    "message": "DNS"
+  },
+  "family_tls": {
+    "message": "TLS certificate"
+  },
+  "family_http": {
+    "message": "HTTP headers"
+  },
+  "family_content": {
+    "message": "Page content"
+  },
+  "family_tech": {
+    "message": "Software versions"
+  },
+  "family_reputation": {
+    "message": "Reputation"
+  },
+  "family_subdomains": {
+    "message": "Subdomains"
+  },
+  "family_exposure": {
+    "message": "Exposure"
+  },
+  "family_trust": {
+    "message": "Trust"
+  },
+  "deadline_domain": {
+    "message": "Domain name expiry",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "deadline_cert": {
+    "message": "TLS certificate expiry",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "deadline_cert100": {
+    "message": "Certificates move to 100 days",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "deadline_eol": {
+    "message": "End of support: $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "deadline_other": {
+    "message": "Deadline (check $ID$)",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_invalid_api_key": {
+    "message": "Your API key is not recognised. Check it in the settings."
+  },
+  "error_api_key_revoked": {
+    "message": "Your API key has been revoked. Create a new one in your AttackScout account."
+  },
+  "error_insufficient_scope": {
+    "message": "Your API key cannot run audits: it needs the scans:write scope."
+  },
+  "error_domain_excluded": {
+    "message": "The owner of this domain asked not to be audited."
+  },
+  "error_invalid_domain": {
+    "message": "This domain name cannot be audited."
+  },
+  "error_domain_not_found": {
+    "message": "This domain does not exist in the DNS."
+  },
+  "error_rate_limited": {
+    "message": "Too many requests. Try again later."
+  },
+  "error_rate_limited_wait": {
+    "message": "Too many requests. Try again in $MINUTES$ min.",
+    "placeholders": {
+      "minutes": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_scan_quota_exceeded": {
+    "message": "Daily audit quota reached. Try again tomorrow."
+  },
+  "error_scan_quota_exceeded_wait": {
+    "message": "Daily audit quota reached. Try again in $MINUTES$ min.",
+    "placeholders": {
+      "minutes": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_network": {
+    "message": "AttackScout cannot be reached. Check your connection."
+  },
+  "error_timeout": {
+    "message": "The audit is taking too long. Try again in a few minutes."
+  },
+  "error_unexpected": {
+    "message": "Something went wrong on our side. Try again later."
+  },
+  "optionsTitle": {
+    "message": "AttackScout settings"
+  },
+  "optionsKeyLabel": {
+    "message": "API key"
+  },
+  "optionsKeyHelp": {
+    "message": "Create a key in your AttackScout account, “API keys” page: channel “browser extension”, scope scans:write only. The key stays in this browser (local storage, never synced) and is only sent to AttackScout."
+  },
+  "optionsCreateKey": {
+    "message": "Create a free key"
+  },
+  "optionsSave": {
+    "message": "Save"
+  },
+  "optionsRemove": {
+    "message": "Remove the key"
+  },
+  "optionsSaved": {
+    "message": "Key saved."
+  },
+  "optionsRemoved": {
+    "message": "Key removed."
+  },
+  "optionsInvalid": {
+    "message": "This is not an AttackScout key (as_live_ followed by 48 hexadecimal characters)."
+  },
+  "optionsCurrent": {
+    "message": "Saved key: $PREFIX$…",
+    "placeholders": {
+      "prefix": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsNone": {
+    "message": "No key saved."
+  },
+  "optionsPrivacyTitle": {
+    "message": "Privacy"
+  },
+  "optionsPrivacy": {
+    "message": "The extension reads the address of the active tab only when you open it, keeps no history and collects no browsing data. When you click “Run the public audit”, it sends the domain name alone to AttackScout, with your key. Nothing runs automatically."
+  }
+}

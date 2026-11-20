@@ -1,0 +1,273 @@
+{
+  "extName": {
+    "message": "AttackScout: nota de seguridad de este sitio"
+  },
+  "extShortName": {
+    "message": "AttackScout"
+  },
+  "extDescription": {
+    "message": "La nota de seguridad pública (A a F) del sitio que visitas, en un clic. Solo se envía el nombre de dominio, y solo al hacer clic."
+  },
+  "actionTitle": {
+    "message": "AttackScout: evaluar este sitio"
+  },
+  "popupNoDomain": {
+    "message": "Esta página no tiene un nombre de dominio público que auditar."
+  },
+  "popupDomainLabel": {
+    "message": "Sitio:"
+  },
+  "popupPrivacyNote": {
+    "message": "Solo se envía este nombre de dominio a AttackScout, al hacer clic. La auditoría solo lee lo que es público en Internet."
+  },
+  "popupRun": {
+    "message": "Lanzar la auditoría pública"
+  },
+  "popupRunning": {
+    "message": "Auditoría en curso… Puede tardar hasta un minuto."
+  },
+  "popupNeedKey": {
+    "message": "Añade tu clave de API de AttackScout en los ajustes para lanzar auditorías."
+  },
+  "popupOpenOptions": {
+    "message": "Abrir los ajustes"
+  },
+  "popupCreateKey": {
+    "message": "Crear una clave gratuita"
+  },
+  "popupGradeAria": {
+    "message": "Nota $GRADE$",
+    "placeholders": {
+      "grade": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupPartial": {
+    "message": "Nota parcial: se pudieron verificar menos del 70 % de los controles."
+  },
+  "popupCached": {
+    "message": "Resultado de las últimas 24 horas."
+  },
+  "popupFailedCount": {
+    "message": "Puntos que corregir: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupNoFailure": {
+    "message": "Ningún punto que corregir en la auditoría pública."
+  },
+  "popupMainPoints": {
+    "message": "Puntos principales"
+  },
+  "popupFamilyCount": {
+    "message": "$FAMILY$: $COUNT$",
+    "placeholders": {
+      "family": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      }
+    }
+  },
+  "popupDeadlines": {
+    "message": "Próximos vencimientos"
+  },
+  "popupFullResult": {
+    "message": "Ver el resultado completo"
+  },
+  "popupRetry": {
+    "message": "Reintentar"
+  },
+  "severity_blocking": {
+    "message": "Bloqueante"
+  },
+  "severity_critical": {
+    "message": "Crítica"
+  },
+  "severity_high": {
+    "message": "Alta"
+  },
+  "severity_medium": {
+    "message": "Media"
+  },
+  "severity_low": {
+    "message": "Baja"
+  },
+  "severity_info": {
+    "message": "Info"
+  },
+  "family_email": {
+    "message": "Correo"
+  },
+  "family_web": {
+    "message": "Sitio web"
+  },
+  "family_domain": {
+    "message": "Nombre de dominio"
+  },
+  "family_dns": {
+    "message": "DNS"
+  },
+  "family_tls": {
+    "message": "Certificado TLS"
+  },
+  "family_http": {
+    "message": "Cabeceras HTTP"
+  },
+  "family_content": {
+    "message": "Contenido de las páginas"
+  },
+  "family_tech": {
+    "message": "Versiones de software"
+  },
+  "family_reputation": {
+    "message": "Reputación"
+  },
+  "family_subdomains": {
+    "message": "Subdominios"
+  },
+  "family_exposure": {
+    "message": "Exposición"
+  },
+  "family_trust": {
+    "message": "Confianza"
+  },
+  "deadline_domain": {
+    "message": "Caducidad del nombre de dominio",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "deadline_cert": {
+    "message": "Caducidad del certificado TLS",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "deadline_cert100": {
+    "message": "Paso de los certificados a 100 días",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "deadline_eol": {
+    "message": "Fin del soporte: $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "deadline_other": {
+    "message": "Vencimiento (control $ID$)",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_invalid_api_key": {
+    "message": "Tu clave de API no se reconoce. Revísala en los ajustes."
+  },
+  "error_api_key_revoked": {
+    "message": "Tu clave de API ha sido revocada. Crea otra en tu cuenta de AttackScout."
+  },
+  "error_insufficient_scope": {
+    "message": "Tu clave de API no puede lanzar auditorías: necesita el permiso scans:write."
+  },
+  "error_domain_excluded": {
+    "message": "El titular de este dominio ha pedido no ser auditado."
+  },
+  "error_invalid_domain": {
+    "message": "Este nombre de dominio no se puede auditar."
+  },
+  "error_domain_not_found": {
+    "message": "Este dominio no existe en el DNS."
+  },
+  "error_rate_limited": {
+    "message": "Demasiadas solicitudes. Inténtalo más tarde."
+  },
+  "error_rate_limited_wait": {
+    "message": "Demasiadas solicitudes. Inténtalo dentro de $MINUTES$ min.",
+    "placeholders": {
+      "minutes": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_scan_quota_exceeded": {
+    "message": "Cuota diaria de auditorías alcanzada. Inténtalo mañana."
+  },
+  "error_scan_quota_exceeded_wait": {
+    "message": "Cuota diaria de auditorías alcanzada. Inténtalo dentro de $MINUTES$ min.",
+    "placeholders": {
+      "minutes": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_network": {
+    "message": "No se puede contactar con AttackScout. Revisa tu conexión."
+  },
+  "error_timeout": {
+    "message": "La auditoría tarda demasiado. Inténtalo dentro de unos minutos."
+  },
+  "error_unexpected": {
+    "message": "Ha ocurrido un problema por nuestra parte. Inténtalo más tarde."
+  },
+  "optionsTitle": {
+    "message": "Ajustes de AttackScout"
+  },
+  "optionsKeyLabel": {
+    "message": "Clave de API"
+  },
+  "optionsKeyHelp": {
+    "message": "Crea una clave en tu cuenta de AttackScout, página «Claves de API»: canal «extensión de navegador», solo el permiso scans:write. La clave se queda en este navegador (almacenamiento local, nunca sincronizado) y solo se envía a AttackScout."
+  },
+  "optionsCreateKey": {
+    "message": "Crear una clave gratuita"
+  },
+  "optionsSave": {
+    "message": "Guardar"
+  },
+  "optionsRemove": {
+    "message": "Quitar la clave"
+  },
+  "optionsSaved": {
+    "message": "Clave guardada."
+  },
+  "optionsRemoved": {
+    "message": "Clave quitada."
+  },
+  "optionsInvalid": {
+    "message": "No es una clave de AttackScout (as_live_ seguido de 48 caracteres hexadecimales)."
+  },
+  "optionsCurrent": {
+    "message": "Clave guardada: $PREFIX$…",
+    "placeholders": {
+      "prefix": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsNone": {
+    "message": "Ninguna clave guardada."
+  },
+  "optionsPrivacyTitle": {
+    "message": "Privacidad"
+  },
+  "optionsPrivacy": {
+    "message": "La extensión solo lee la dirección de la pestaña activa cuando la abres, no guarda historial y no recoge datos de navegación. Al hacer clic en «Lanzar la auditoría pública», envía solo el nombre de dominio a AttackScout, con tu clave. Nada se envía automáticamente."
+  }
+}

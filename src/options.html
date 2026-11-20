@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AttackScout</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="options">
+    <header class="brand">
+      <img src="icons/icon-32.png" width="20" height="20" alt="" />
+      <h1 data-i18n="optionsTitle"></h1>
+    </header>
+    <main>
+      <form id="key-form" autocomplete="off">
+        <label for="key" data-i18n="optionsKeyLabel"></label>
+        <input id="key" name="key" type="password" spellcheck="false" autocomplete="off" aria-describedby="key-help" />
+        <p id="key-help" class="muted small" data-i18n="optionsKeyHelp"></p>
+        <div class="actions">
+          <button type="submit" class="button" data-i18n="optionsSave"></button>
+          <button type="button" id="remove" class="button secondary" data-i18n="optionsRemove" hidden></button>
+        </div>
+      </form>
+      <p><a id="create-key" class="link" data-i18n="optionsCreateKey" hidden></a></p>
+      <p id="current"></p>
+      <p id="status" aria-live="polite"></p>
+      <section>
+        <h2 data-i18n="optionsPrivacyTitle"></h2>
+        <p data-i18n="optionsPrivacy"></p>
+      </section>
+    </main>
+    <script type="module" src="options.js"></script>
+  </body>
+</html>

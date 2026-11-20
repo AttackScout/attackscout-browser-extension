@@ -1,0 +1,22 @@
+{
+  "name": "attackscout-navigateur",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Firefox and Edge extension: public security grade of the site you are visiting, on click.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "coverage": "vitest run --coverage",
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "4.1.12",
+    "fflate": "0.8.2",
+    "happy-dom": "21.0.4",
+    "vitest": "4.1.12"
+  }
+}
