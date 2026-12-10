@@ -1,5 +1,9 @@
 # AttackScout browser extension
 
+[![Domain grade by AttackScout](https://attackscout.com/api/v1/grade/attackscout.com.svg)](https://attackscout.com/d/attackscout.com?src=badge&utm_source=github-readme&utm_medium=readme&utm_campaign=attackscout-browser-extension)
+
+**See also:** [Pathly](https://pathlyhq.com/?utm_source=github-readme&utm_medium=readme&utm_campaign=attackscout-browser-extension), checkout and user-journey monitoring for online shops.
+
 Firefox and Edge (Manifest V3). One click on the icon runs the public audit of the current site's domain and shows its grade, the main points to fix and upcoming deadlines.
 
 Part of [AttackScout](https://attackscout.com/en?utm_source=github&utm_medium=repo&utm_campaign=attackscout-browser-extension): what an attacker can see of your site from the Internet, explained simply, with the fix.
